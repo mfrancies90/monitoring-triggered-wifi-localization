@@ -1,4 +1,3 @@
-# monitoring-triggered-wifi-localization
 # Monitoring-Triggered Radio Map Updating for Long-Term Wi-Fi Fingerprinting Localization
 
 Code for the paper *"Monitoring-Triggered Radio Map Updating for Long-Term Wi-Fi Fingerprinting Localization"* (submitted to IEEE Journal of Indoor and Seamless Positioning and Navigation, J-ISPIN).
